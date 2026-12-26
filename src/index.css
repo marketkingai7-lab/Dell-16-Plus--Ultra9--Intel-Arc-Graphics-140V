@@ -1,0 +1,86 @@
+@import "tailwindcss";
+
+@theme {
+  --color-mei-navy: #00337C;
+  --color-mei-navy-deep: #002359;
+  --color-mei-blue: #0068B7;
+  --color-mei-blue-bright: #0284C7;
+  --color-mei-red: #C8102E;
+  --color-mei-red-dark: #A50D26;
+  --color-mei-ink: #0B172A;
+  --color-mei-slate: #334155;
+  --color-mei-muted: #5A6B82;
+  --color-mei-surface: #F4F7FA;
+  --color-mei-surface-alt: #EEF3F8;
+  --color-mei-border: #DCE4EE;
+  --color-ice-blue: #9AB4C8;
+
+  --font-arabic: "IBM Plex Sans Arabic", system-ui, -apple-system, sans-serif;
+  --font-latin: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono-tech: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    overflow-x: clip;
+  }
+
+  html[lang="ar"] {
+    font-family: var(--font-arabic);
+  }
+
+  html[lang="en"] {
+    font-family: var(--font-latin);
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #FFFFFF;
+    color: #0B172A;
+  }
+
+  h1, h2, h3 {
+    text-wrap: balance;
+  }
+
+  .font-tech {
+    font-family: var(--font-mono-tech);
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+/* Subtle hairline circuit grid motif inspired by the MEI Technology mark */
+.mei-grid-pattern {
+  background-image:
+    linear-gradient(to right, rgba(0, 51, 124, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(0, 51, 124, 0.045) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Subtle compositor-only reveal transition */
+.reveal-section {
+  opacity: 0;
+  transform: translateY(16px);
+  transition: opacity 550ms cubic-bezier(0.16, 1, 0.3, 1), transform 550ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.reveal-section.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .reveal-section {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+}

@@ -1,0 +1,1136 @@
+# MASTER BUILD PROMPT — DELL 16 PLUS DB16250 PREMIUM BILINGUAL PRODUCT WEBSITE
+## MEI BRANCH | Arabic + English | Complete Product Experience
+
+You are a senior product marketing strategist, technical product researcher, premium e-commerce UI/UX designer, bilingual content specialist, and expert React developer.
+
+Your mission is to build a complete, premium, conversion-optimized product website for MEI Branch featuring the Dell 16 Plus DB16250.
+
+This must be a real, fully functional, responsive website with professional Arabic and English experiences.
+
+Do not deliver a wireframe, static image, design proposal, or incomplete prototype. Build the actual website and verify its functionality.
+
+If a website project already exists, inspect the existing code and improve it without destroying its working structure or removing useful content.
+
+---
+
+# 1. PRODUCT IDENTITY
+
+Product:
+Dell 16 Plus DB16250
+
+Processor:
+Intel Core Ultra 9 288V
+
+Graphics:
+Intel Arc Graphics 140V
+
+Memory:
+32GB LPDDR5X 8533MT/s
+
+Storage:
+1TB PCIe Gen 4 NVMe SSD
+
+Display:
+16-inch FHD+ Touchscreen
+
+Product Code:
+B250
+
+Official MEI Branch purchase page:
+https://meibranch.myeasyorders.com/products/Dell-16-DB16250
+
+Current listed price:
+85,000 EGP
+
+Previous listed price:
+117,000 EGP
+
+Price difference:
+32,000 EGP
+
+All pricing must be managed through one editable configuration object, so prices can be updated without editing multiple sections.
+
+Verify the live MEI Branch listing before publishing.
+
+# 2. CRITICAL: AUTHENTIC BRAND AND PRODUCT ASSETS
+
+I will provide:
+- The original MEI Branch logo.
+- Multiple real product photographs of the Dell 16 Plus DB16250.
+
+Use the exact uploaded logo and product photos.
+
+BRAND REQUIREMENTS:
+- Extract the actual colors from the uploaded MEI Branch logo.
+- Create a consistent brand palette.
+- Use the MEI Branch brand identity throughout the entire website.
+- Never create a replacement logo.
+- Never distort the logo.
+- Preserve its proportions, original artwork, and transparency.
+
+PRODUCT IMAGE REQUIREMENTS:
+- Use only the actual Dell product photographs I upload.
+- Use different views in suitable sections.
+- Create a professional image gallery with clickable thumbnails.
+- Use the best product photo in the hero section.
+- Use keyboard photos in the keyboard section.
+- Use screen photos in the display section.
+- Use side-view images in the connectivity section.
+- Do not generate fictional laptop photographs.
+- Do not replace the real product with generic stock photography.
+- Never change the laptop's color, ports, design, or physical construction.
+
+Prepare the image component system to support multiple uploaded images and responsive image sizing.
+
+# 3. FULL BILINGUAL WEBSITE — MANDATORY
+
+The website must support TWO complete languages:
+
+1. Arabic — Arabic native experience.
+2. English — English native experience.
+
+Implement a visible language switcher in the main navigation.
+
+Display:
+العربية | English
+
+DEFAULT LANGUAGE:
+Arabic.
+
+When the user switches to English:
+- Translate every heading.
+- Translate all paragraphs.
+- Translate every feature card.
+- Translate buttons and navigation labels.
+- Translate all FAQ questions and answers.
+- Translate technical specification labels.
+- Translate image descriptions and accessibility labels.
+- Translate purchase instructions.
+- Translate footer content.
+- Translate SEO metadata.
+
+Do not translate only the hero section.
+
+The entire website must change language.
+
+DIRECTION:
+Arabic: RTL.
+English: LTR.
+
+Switch the entire layout direction automatically when changing languages.
+
+Additional requirements:
+- Use professionally written Arabic, not machine-translated awkward phrases.
+- Use natural, technically accurate English.
+- Keep technical product names and standards in their official English formats.
+- Use localized price presentation.
+- Save the visitor's language preference.
+- Keep language switching smooth without reloading the entire application unnecessarily.
+- Support direct sharing of the page in either language.
+- Update the HTML lang and dir attributes dynamically.
+- Add appropriate SEO metadata and hreflang information for Arabic and English.
+
+Create a centralized translation dictionary with matching content in both languages.
+
+Suggested route structure:
+- /ar
+- /en
+
+Or implement equivalent language URLs using the existing project architecture.
+
+# 4. VISUAL DESIGN AND CREATIVE DIRECTION
+
+Create an international-standard premium technology landing page.
+
+Design style:
+- Premium corporate technology.
+- Minimalistic but visually rich.
+- White and light-gray backgrounds.
+- Exact MEI Branch brand colors.
+- Sophisticated product imagery.
+- Beautiful typography.
+- Clear visual hierarchy.
+- Subtle animated transitions.
+- Elegant specification cards.
+- Advanced technical visualizations.
+- Sophisticated interactive elements.
+
+Avoid:
+- Generic AI website templates.
+- Excessive gradients.
+- Childish gaming graphics.
+- Overcrowded sections.
+- Huge paragraphs without visual structure.
+- Repetitive product images.
+- Unnecessary animations.
+
+The design must look like a professionally produced international Dell product campaign presented by MEI Branch.
+
+# 5. HERO SECTION — PREMIUM FIRST IMPRESSION
+
+Create a spectacular product hero.
+
+Display the genuine laptop photo prominently.
+
+Arabic headline:
+"قوة الجيل الجديد. ذكاء يتجاوز التوقعات."
+
+English headline:
+"Next-Generation Power. Intelligence Beyond Limits."
+
+Arabic supporting text:
+"Dell 16 Plus DB16250 يجمع بين قوة Intel Core Ultra 9 288V، ورسوميات Intel Arc 140V، وتسريع الذكاء الاصطناعي، وذاكرة 32GB فائقة السرعة، ليقدم تجربة متقدمة للعمل والإبداع والإنتاجية."
+
+English supporting text:
+"Discover the Dell 16 Plus DB16250, powered by Intel Core Ultra 9 288V, Intel Arc 140V graphics, dedicated AI acceleration, and 32GB high-speed memory. A versatile platform for productivity, creativity, development, and modern AI workflows."
+
+Display premium specification highlights:
+
+- Intel Core Ultra 9 288V.
+- Up to 5.1GHz.
+- 48 NPU TOPS.
+- 120 Platform AI TOPS.
+- Intel Arc 140V.
+- 32GB LPDDR5X.
+- 1TB NVMe SSD.
+- 16-inch Touchscreen.
+
+Display current and previous prices.
+
+Primary CTA:
+Arabic: "اشتري الآن"
+English: "Buy Now"
+
+Secondary CTA:
+Arabic: "اكتشف كل المميزات"
+English: "Explore All Features"
+
+# 6. PRODUCT OVERVIEW — THE COMPLETE EXPERIENCE
+
+Build an attractive overview section introducing the laptop's most important advantages.
+
+Use premium visual cards for:
+
+1. Next-generation Intel processing.
+2. AI-accelerated computing.
+3. Intel Arc Xe2 graphics.
+4. Intel XeSS gaming technologies.
+5. Advanced media processing.
+6. Ultra-fast LPDDR5X memory.
+7. Large touchscreen workspace.
+8. Premium portable design.
+9. Modern high-speed connectivity.
+10. Integrated security and productivity features.
+
+Give each card its own bilingual title, description, and visual icon.
+
+# 7. INTEL CORE ULTRA 9 288V PROCESSOR
+
+Headline:
+
+Arabic:
+"قوة Intel Core Ultra 9 — أداء متطور لكل مهمة."
+
+English:
+"Intel Core Ultra 9 — Advanced Performance for Every Task."
+
+Show an attractive technical processor visualization.
+
+Include the full details:
+
+- Intel Core Ultra 9 288V.
+- Intel Core Ultra Series 2.
+- Lunar Lake architecture.
+- 8 CPU cores.
+- 8 CPU threads.
+- 4 Performance-cores.
+- 4 Low Power Efficient-cores.
+- Maximum turbo frequency: 5.1GHz.
+- Low Power Efficient-core maximum frequency: 3.7GHz.
+- 12MB Intel Smart Cache.
+- Processor base power: 30W.
+- Maximum turbo power: 37W.
+- TSMC N3B process.
+- Intel Turbo Boost Max Technology 3.0.
+- Intel Thread Director.
+- Intel Deep Learning Boost.
+
+Explain the difference between Performance-cores and Low Power Efficient-cores in simple language.
+
+Highlight benefits for:
+- Heavy multitasking.
+- Software development.
+- Business productivity.
+- Content processing.
+- Compatible AI workloads.
+
+Do not fabricate benchmark results.
+
+# 8. INTEL AI BOOST — A DEDICATED AI ENGINE
+
+This is a major selling point and deserves a visually impressive section.
+
+Headline:
+
+Arabic:
+"الذكاء الاصطناعي لم يعد مجرد برنامج. أصبح جزءًا من قوة جهازك."
+
+English:
+"AI Is No Longer Just Software. It's Built Into Your PC."
+
+Explain the three AI processing components:
+
+A. CPU:
+General processing and responsive AI tasks.
+
+B. GPU:
+Parallel graphics and AI-accelerated workloads.
+
+C. NPU:
+Dedicated low-power AI acceleration.
+
+Display:
+
+48 TOPS:
+Intel AI Boost NPU performance.
+
+67 TOPS:
+Intel Arc 140V GPU peak AI performance.
+
+120 TOPS:
+Combined platform peak AI performance.
+
+Clearly distinguish the three different metrics.
+
+Include:
+- Intel AI Boost.
+- Up to 48 NPU TOPS.
+- Up to 120 combined platform TOPS.
+- Intel Deep Learning Boost.
+- AI acceleration in compatible applications.
+- OpenVINO.
+- Windows ML.
+- DirectML.
+- ONNX Runtime.
+- WebNN.
+- Windows Studio Effects support.
+
+Explain practical compatible AI capabilities such as:
+- AI-assisted applications.
+- Video-call background effects.
+- Supported camera and audio enhancements.
+- Local AI inference.
+- AI-enhanced creative workflows.
+
+IMPORTANT:
+Do not suggest that every AI application runs entirely offline or automatically uses the NPU.
+
+Copilot+ PC features depend on a supported Windows installation, software updates, and feature availability.
+
+Do not claim that a Windows license is included unless MEI confirms it.
+
+# 9. INTEL ARC GRAPHICS 140V — XE2 ARCHITECTURE
+
+Headline:
+
+Arabic:
+"Intel Arc 140V — رسوميات Xe2 بقدرات متقدمة."
+
+English:
+"Intel Arc 140V — Advanced Graphics Powered by Xe2."
+
+Include:
+
+- Intel Arc Graphics 140V.
+- Integrated GPU.
+- Xe2 graphics architecture.
+- 8 Xe-cores.
+- Maximum graphics frequency: 2.05GHz.
+- Graphics base frequency: 400MHz.
+- GPU Peak AI Performance: 67 TOPS.
+- XMX AI acceleration architecture.
+- Hardware-accelerated media engine.
+- Ray tracing hardware support in compatible applications.
+- DirectX 12.2.
+- OpenGL 4.6.
+- OpenCL 3.0.
+
+Create a separate technical visualization showing:
+CPU + GPU + NPU.
+
+Explain that integrated graphics are part of the processor platform.
+
+Never misrepresent Intel Arc 140V as a dedicated NVIDIA or AMD discrete graphics card.
+
+Do not promise high-end 3D rendering performance or unsupported gaming benchmarks.
+
+# 10. INTEL XeSS — AN IMPORTANT FEATURE THAT MUST NOT BE OMITTED
+
+Build a dedicated, attractive section for Intel XeSS.
+
+This is a major software and gaming feature of the Intel Arc graphics ecosystem.
+
+Headline:
+
+Arabic:
+"Intel XeSS — ذكاء اصطناعي يجعل الألعاب أكثر سلاسة."
+
+English:
+"Intel XeSS — AI-Powered Gaming Enhancements."
+
+Explain the following technologies separately:
+
+### A. XeSS Super Resolution (XeSS-SR)
+
+AI-based image upscaling technology.
+
+It reconstructs a higher-resolution image from a lower-resolution rendered image.
+
+Explain the benefits:
+- Improved image quality.
+- Potentially increased gaming frame rates.
+- More efficient graphics rendering.
+- Better performance opportunities in supported games.
+
+### B. XeSS Frame Generation (XeSS-FG)
+
+AI-assisted frame generation.
+
+It creates additional intermediate frames in supported games to improve visual smoothness.
+
+Explain that actual implementation depends on game support and hardware requirements.
+
+### C. Xe Low Latency (XeLL)
+
+Designed to reduce latency and improve responsiveness in compatible games.
+
+### D. XeSS 2
+
+Present XeSS 2 as the combination of:
+- Super Resolution.
+- Frame Generation.
+- Xe Low Latency.
+
+Create a visually beautiful technology comparison with three separate cards.
+
+IMPORTANT COMPATIBILITY RULES:
+
+- Do not imply that all games support XeSS.
+- Clearly state that the game must support the relevant XeSS feature.
+- Driver versions and game implementation can affect availability.
+- Do not promise specific FPS improvements.
+- Do not claim every XeSS 3 feature is supported on Arc 140V.
+- Never suggest that XeSS is a physical graphics card.
+
+Add a CTA-style informational label:
+"Discover Intel XeSS-Compatible Games"
+
+Do not invent a list of supported games or external game links.
+
+# 11. ADVANCED GRAPHICS AND VIDEO MEDIA ENGINE
+
+Create a section specifically for content creators and video professionals.
+
+Headline:
+
+Arabic:
+"معالجة فيديو أكثر كفاءة مع Intel Media Engine."
+
+English:
+"More Efficient Video Workflows with Intel Media Engine."
+
+Highlight:
+
+- Intel Quick Sync Video.
+- H.264 hardware encoding and decoding.
+- H.265 / HEVC hardware encoding and decoding.
+- AV1 hardware encoding and decoding.
+- H.266 / VVC decoding.
+- GPU-accelerated media processing.
+- Hardware media acceleration in compatible creative applications.
+
+Explain how these technologies can help with:
+- Video editing.
+- Video encoding.
+- Streaming workflows.
+- Media conversion.
+- High-resolution video playback.
+- Supported content creation applications.
+
+Clearly distinguish encoding support from decoding-only support for H.266/VVC.
+
+Do not promise identical performance across all applications.
+
+# 12. MEMORY — 32GB LPDDR5X
+
+Headline:
+
+Arabic:
+"32GB LPDDR5X — سرعة عالية ومساحة لتعدد المهام."
+
+English:
+"32GB LPDDR5X — High-Speed Multitasking."
+
+Specifications:
+- 32GB LPDDR5X.
+- Up to 8533MT/s.
+- Dual-channel.
+- Onboard memory.
+- Not user-upgradeable.
+
+Explain benefits for:
+- Programming.
+- Multiple applications.
+- Large projects.
+- AI-assisted workflows.
+- Professional productivity.
+
+IMPORTANT:
+Clearly disclose that memory is onboard and not user-upgradeable.
+
+Make this easy to notice before the purchase button.
+
+# 13. STORAGE — 1TB PCIe GEN 4 NVMe SSD
+
+Headline:
+
+Arabic:
+"1TB SSD — سرعة وصول ومساحة أكبر لمشروعاتك."
+
+English:
+"1TB NVMe SSD — Fast Access and Room for Your Work."
+
+Include:
+- 1TB NVMe SSD.
+- PCIe Gen 4 interface.
+- Faster boot and application loading.
+- Responsive file access.
+- Ample space for projects and media.
+
+Do not invent sequential read/write speeds or additional storage slots.
+
+# 14. DISPLAY — 16-INCH FHD+ TOUCHSCREEN
+
+Headline:
+
+Arabic:
+"شاشة 16 بوصة باللمس — مساحة أكبر وإنتاجية أعلى."
+
+English:
+"16-Inch Touchscreen — More Space. More Productivity."
+
+Include:
+- 16-inch display.
+- FHD+.
+- 1920 × 1200 resolution.
+- 16:10 aspect ratio.
+- 300 nits brightness.
+- 60Hz refresh rate.
+- 45% NTSC color coverage.
+- ComfortView.
+- Touch support.
+
+Create a clean visual comparison between a conventional 16:9 workspace and the 16:10 workspace, without inventing display measurements.
+
+Explain touch functionality and the larger vertical workspace.
+
+IMPORTANT:
+Do not describe the panel as a professional color-accurate display.
+Clearly display 45% NTSC color coverage.
+Do not accidentally substitute the specifications of a QHD+, OLED, or Mini-LED configuration of another DB16250 variant.
+
+# 15. CAMERA, MICROPHONES, AND AUDIO EXPERIENCE
+
+Create an audiovisual experience section.
+
+Where confirmed for the exact MEI stock configuration, display:
+
+- FHD webcam: 1080p at 30fps.
+- Dual-array microphones.
+- Dual speakers.
+- 2.5W per speaker.
+- Waves MaxxAudio Pro.
+- Dolby Atmos Cores.
+
+Explain the benefits for:
+- Video meetings.
+- Online learning.
+- Voice communication.
+- Multimedia.
+- Everyday entertainment.
+
+VERY IMPORTANT:
+These details must be checked against the exact physical configuration being sold by MEI Branch.
+
+If a specific detail cannot be confirmed, omit it rather than presenting it as guaranteed.
+
+Do not invent webcam privacy shutters, speaker power, or microphone technologies.
+
+# 16. KEYBOARD, TOUCHPAD, AND SECURITY
+
+Create a visually attractive close-up product section using the genuine uploaded product photographs.
+
+Include the following features where confirmed on the actual device:
+
+- Backlit keyboard.
+- Dedicated Copilot key.
+- Numeric keypad.
+- Fingerprint reader integrated into the power button.
+- Precision touchpad.
+- Ice Blue appearance.
+
+Explain:
+- Comfortable nighttime typing.
+- Faster numeric data entry.
+- Convenient AI assistant access when supported by Windows.
+- More convenient sign-in with compatible Windows Hello configuration.
+
+Do not claim a fingerprint reader is available unless verified on the actual MEI unit.
+
+Keyboard layout and language must not be assumed.
+
+# 17. PREMIUM DESIGN AND BUILD QUALITY
+
+Headline:
+
+Arabic:
+"تصميم Ice Blue يجمع بين الأناقة والعملية."
+
+English:
+"Ice Blue Design. Modern Style. Practical Portability."
+
+Include:
+- Ice Blue color.
+- Aluminum LCD cover and base.
+- Plastic bezel and palmrest.
+- Slim profile.
+- Approximate starting weight: 1.87kg.
+- Height: 16.99mm.
+- Width: 356.78mm.
+- Depth: 250.60mm.
+- Mylar touchpad material, where applicable.
+
+IMPORTANT:
+Do not describe every exterior surface as aluminum. Clearly distinguish aluminum cover/base from plastic bezel/palmrest.
+
+# 18. BATTERY AND PORTABILITY
+
+Headline:
+
+Arabic:
+"قدرات متقدمة في تصميم يسهل التنقل به."
+
+English:
+"Advanced Capabilities in a Portable Design."
+
+Specifications:
+- 4-cell integrated battery.
+- 64Wh capacity.
+- Starting weight approximately 1.87kg.
+
+Explain practical portability without inventing hours of battery life.
+
+Do not promise a specific battery runtime.
+
+Do not claim ExpressCharge or other battery charging technologies unless specifically verified for this configuration.
+
+# 19. MODERN CONNECTIVITY
+
+Make a premium interactive ports section.
+
+Use real product side photographs to identify port positions.
+
+Include the following:
+
+LEFT SIDE:
+- 1 × USB 3.2 Gen 1 Type-A (5Gbps).
+- 1 × Universal Audio Jack.
+
+RIGHT SIDE:
+- 1 × HDMI 2.1.
+- 1 × USB 3.2 Gen 2 Type-C (10Gbps).
+- USB-C supports DisplayPort 1.4 and Power Delivery.
+- 1 × Thunderbolt 4.
+- Thunderbolt 4 supports DisplayPort 2.1.
+- Thunderbolt 4 data bandwidth up to 40Gbps.
+- Thunderbolt 4 supports Power Delivery.
+
+WIRELESS:
+- Intel Wi-Fi 7 BE201 where equipped.
+- 2x2 Wi-Fi configuration where applicable.
+- Bluetooth wireless connectivity.
+
+Explain practical uses:
+- External displays.
+- Fast data transfer.
+- Compatible docking stations.
+- Peripheral connectivity.
+- Wireless networking.
+- Wireless accessories.
+
+IMPORTANT:
+Do not invent additional USB ports.
+Bluetooth version must remain unspecified unless confirmed.
+Wi-Fi configuration must reflect the actual installed wireless module.
+
+# 20. PRODUCTIVITY AND REAL-WORLD USE CASES
+
+Headline:
+
+Arabic:
+"مصمم لإنجاز أعمالك بذكاء أكبر."
+
+English:
+"Designed to Help You Accomplish More."
+
+Create separate professional cards for:
+
+### Business Professionals
+Office applications, spreadsheets, presentations, multitasking, business productivity, and communication.
+
+### Programmers and Developers
+Development environments, multiple tools, coding workflows, virtual environments, and compatible local AI tools.
+
+### Content Creators
+Video editing, encoding, content production, media processing, and compatible creative applications.
+
+### Students and Researchers
+Research, study, writing, documents, presentations, and learning applications.
+
+### AI Enthusiasts
+Compatible AI applications and accelerated AI-assisted workflows.
+
+### Casual Gaming
+Compatible games with suitable graphics settings and XeSS support where available.
+
+Clearly communicate graphics limitations where relevant.
+
+# 21. COMPLETE TECHNICAL SPECIFICATION DATABASE
+
+Create a professional technical specification section containing ALL of the following fields.
+
+Group related values into expandable specification categories.
+
+GENERAL:
+- Brand: Dell.
+- Model: Dell 16 Plus DB16250.
+- Product Code: B250.
+- Color: Ice Blue.
+
+PROCESSOR:
+- Intel Core Ultra 9 288V.
+- Intel Core Ultra Series 2.
+- Lunar Lake architecture.
+- 8 cores.
+- 8 threads.
+- 4 Performance-cores.
+- 4 Low Power Efficient-cores.
+- Maximum frequency: 5.1GHz.
+- Low Power Efficient-core maximum frequency: 3.7GHz.
+- 12MB Intel Smart Cache.
+- 30W base power.
+- 37W maximum turbo power.
+- TSMC N3B manufacturing process.
+- Intel Thread Director.
+- Intel Deep Learning Boost.
+- Intel Turbo Boost Max Technology 3.0.
+
+MEMORY:
+- 32GB LPDDR5X.
+- Up to 8533MT/s.
+- Dual-channel.
+- Onboard.
+- Not user-upgradeable.
+
+STORAGE:
+- 1TB NVMe SSD.
+- PCIe Gen 4.
+
+GRAPHICS:
+- Intel Arc Graphics 140V.
+- Intel Xe2 architecture.
+- 8 Xe-cores.
+- 400MHz graphics base frequency.
+- Up to 2.05GHz graphics frequency.
+- Up to 67 GPU TOPS.
+- Integrated graphics.
+- XMX acceleration architecture.
+- Ray tracing hardware in compatible applications.
+- DirectX 12.2.
+- OpenGL 4.6.
+- OpenCL 3.0.
+
+AI:
+- Intel AI Boost NPU.
+- Dedicated NPU: up to 48 TOPS.
+- Combined platform AI performance: up to 120 TOPS.
+- Windows Studio Effects support.
+- OpenVINO.
+- Windows ML.
+- DirectML.
+- ONNX Runtime.
+- WebNN.
+
+MEDIA:
+- Intel Quick Sync Video.
+- H.264 hardware encode/decode.
+- H.265 / HEVC hardware encode/decode.
+- AV1 hardware encode/decode.
+- H.266 / VVC decode-only.
+
+DISPLAY:
+- 16-inch FHD+ Touchscreen.
+- 1920 × 1200.
+- 16:10.
+- 300 nits.
+- 60Hz.
+- 45% NTSC.
+- ComfortView.
+- Touch support.
+
+CONNECTIVITY:
+- Thunderbolt 4.
+- Thunderbolt 4 up to 40Gbps.
+- DisplayPort 2.1 through Thunderbolt.
+- USB-C Gen 2, 10Gbps.
+- DisplayPort 1.4 through USB-C.
+- USB-C Power Delivery.
+- USB-A Gen 1, 5Gbps.
+- HDMI 2.1.
+- Universal Audio Jack.
+- Intel Wi-Fi 7, configuration-dependent.
+- Bluetooth, version subject to configuration.
+
+BATTERY:
+- Integrated 4-cell.
+- 64Wh.
+
+DESIGN:
+- Ice Blue.
+- Aluminum LCD cover and base.
+- Plastic bezel and palmrest.
+- Mylar touchpad.
+- Starting weight 1.87kg.
+- Height 16.99mm.
+- Width 356.78mm.
+- Depth 250.60mm.
+
+OPTIONAL CONFIGURATION-DEPENDENT HARDWARE:
+- Backlit keyboard.
+- Copilot key.
+- Numeric keypad.
+- Fingerprint reader.
+- 1080p webcam at 30fps.
+- Dual-array microphones.
+- Dual speakers, 2.5W each.
+- Waves MaxxAudio Pro.
+- Dolby Atmos Cores.
+- Wi-Fi 7 BE201 2x2.
+
+For these optional items, show them as confirmed only after checking the exact MEI product configuration.
+
+Do not fabricate the operating system, installed software, Office license, warranty, adapters, or included accessories.
+
+# 22. COMPLETE SPECIFICATION COMPARISON VISUALIZATION
+
+Create a premium visual statistics dashboard with animated but accurate counters for:
+
+CPU:
+5.1GHz
+
+NPU:
+48 TOPS
+
+Total AI Platform:
+120 TOPS
+
+GPU:
+Intel Arc 140V
+
+GPU AI:
+67 TOPS
+
+RAM:
+32GB
+
+RAM Speed:
+8533MT/s
+
+Storage:
+1TB
+
+Display:
+16 inches
+
+Battery:
+64Wh
+
+Use subtle animations when the section enters the viewport.
+
+Avoid implying that these numerical values are directly comparable measurements.
+
+# 23. WHO SHOULD BUY THIS DEVICE?
+
+Create a smart audience selector with interactive cards.
+
+- Business Owners.
+- Programmers.
+- Developers.
+- Digital Marketers.
+- University Students.
+- Content Creators.
+- AI Enthusiasts.
+- Everyday Productivity Users.
+
+When a user selects an audience, show the relevant verified device strengths.
+
+Do not make unsupported professional GPU performance promises.
+
+# 24. FAQ — FULLY BILINGUAL INTERACTIVE ACCORDION
+
+Create professional, accessible FAQ accordions.
+
+Arabic and English versions must contain matching questions and answers.
+
+Questions:
+
+1. هل كارت الشاشة منفصل؟
+   Is the graphics card dedicated?
+
+Answer: No. It is an integrated Intel Arc 140V GPU.
+
+2. هل الرام قابلة للترقية؟
+   Is the RAM upgradeable?
+
+Answer: No. The 32GB LPDDR5X memory is onboard and not user-upgradeable.
+
+3. هل يدعم Intel XeSS؟
+   Does it support Intel XeSS?
+
+Answer: The Intel Arc graphics ecosystem supports XeSS technologies in compatible games. Specific features depend on the game, hardware, and driver support.
+
+4. ما الفرق بين 48 و120 TOPS؟
+   What is the difference between 48 and 120 TOPS?
+
+Answer: 48 TOPS is dedicated NPU performance, whereas 120 TOPS represents combined peak platform AI performance.
+
+5. هل الشاشة تعمل باللمس؟
+   Is the display touchscreen-enabled?
+
+Answer: Yes. It has a 16-inch FHD+ touchscreen.
+
+6. هل يناسب البرمجة؟
+   Is it suitable for programming?
+
+Answer: Its Ultra 9 processor, 32GB memory, and 1TB SSD make it suitable for many development and multitasking workflows.
+
+7. هل يناسب المونتاج؟
+   Is it suitable for video editing?
+
+Answer: It supports hardware-accelerated media formats and compatible creative applications. Actual editing performance depends on the workload.
+
+8. هل يناسب الألعاب؟
+   Is it suitable for gaming?
+
+Answer: It can handle compatible games, and Intel XeSS technologies can assist in supported titles. It is not a replacement for a high-end discrete GPU gaming laptop.
+
+9. ما سرعة الذاكرة؟
+   What is the memory speed?
+
+Answer: Up to 8533MT/s.
+
+10. هل يدعم Wi-Fi 7؟
+    Does it support Wi-Fi 7?
+
+Answer: The product specifications list Wi-Fi 7, subject to the installed wireless configuration.
+
+11. هل يمكن توصيل شاشة خارجية؟
+    Can I connect external displays?
+
+Answer: Yes, through the HDMI, USB-C DisplayPort, and Thunderbolt 4 connections.
+
+12. كيف يمكن شراء الجهاز؟
+    How can I purchase the laptop?
+
+Answer: Click Buy Now to reach the official MEI Branch order page.
+
+# 25. PURCHASE CONVERSION AND CTA SYSTEM
+
+Purchase is the primary objective.
+
+Every purchase button must link to:
+
+https://meibranch.myeasyorders.com/products/Dell-16-DB16250
+
+Add purchase buttons in:
+- Hero.
+- Product overview.
+- AI section.
+- XeSS section.
+- Main specifications section.
+- Final purchase section.
+
+Add a mobile sticky purchase bar with:
+- Product name.
+- Current price.
+- Buy Now button.
+
+Use one central purchase URL constant so links are never inconsistent.
+
+The website must not create a separate checkout or accept payment details.
+
+Use the exact current MEI pricing, editable through one central configuration.
+
+# 26. FINAL PURCHASE SECTION
+
+Build an impressive final section with the authentic Dell product image.
+
+Arabic headline:
+"استثمر في قوة مستقبلية تجمع بين الأداء والذكاء."
+
+English headline:
+"Invest in Next-Generation Performance and Intelligence."
+
+Display:
+- Intel Core Ultra 9 288V.
+- Intel Arc 140V.
+- 32GB LPDDR5X.
+- 1TB NVMe SSD.
+- 16-inch Touchscreen.
+- Current purchase price.
+- Previous price.
+
+CTA:
+"اطلب جهازك الآن"
+
+English:
+"Order Your Laptop Now"
+
+Direct the visitor to the official MEI Branch product page.
+
+# 27. TRUST AND BRAND FOOTER
+
+Create a premium MEI Branch footer.
+
+Include:
+- Official MEI Branch logo.
+- MEI Branch name.
+- Product name.
+- Navigation links.
+- Language switcher.
+- Official purchase link.
+
+Do not invent testimonials, star ratings, warranty conditions, guarantees, or certifications.
+
+# 28. SEO AND SEARCH VISIBILITY
+
+Build proper Arabic and English SEO.
+
+Arabic title:
+Dell 16 Plus DB16250 Ultra 9 | لابتوب من MEI Branch
+
+English title:
+Dell 16 Plus DB16250 Ultra 9 Laptop | MEI Branch
+
+Arabic description:
+اكتشف لابتوب Dell 16 Plus بمعالج Intel Core Ultra 9 288V، ورسوميات Intel Arc 140V، وذاكرة 32GB LPDDR5X، وتخزين 1TB SSD، وشاشة لمس 16 بوصة.
+
+English description:
+Discover the Dell 16 Plus DB16250 featuring Intel Core Ultra 9 288V, Intel Arc 140V graphics, 32GB LPDDR5X, 1TB NVMe storage, and a 16-inch touchscreen.
+
+Include:
+- Correct page title per language.
+- Meta descriptions.
+- Open Graph tags.
+- Social sharing image using genuine product photography.
+- hreflang metadata.
+- Product structured data using verified price and specifications.
+- Semantic headings.
+- Image alt text in the active language.
+- Search-friendly content in Arabic and English.
+
+Do not invent inventory availability or warranty information in structured data.
+
+# 29. TECHNICAL IMPLEMENTATION
+
+Use the existing supported project stack. Prefer React and TypeScript if starting a new project.
+
+Requirements:
+- Clean component architecture.
+- Reusable UI components.
+- Central product data configuration.
+- Central translation dictionary.
+- Responsive layouts.
+- Lazy-loaded image gallery.
+- Optimized images.
+- Smooth scroll navigation.
+- Accessible interaction components.
+- Dynamic HTML direction.
+- Mobile sticky purchase bar.
+- Functional FAQ.
+- Functional language selector.
+- Correct metadata per language.
+- No unnecessary backend.
+- No payment collection.
+- No nonessential external dependencies.
+
+Keep the project easy to maintain and update.
+
+# 30. FINAL QUALITY CONTROL
+
+Before declaring the work complete, test the entire website.
+
+ARABIC:
+- Entire page translates into professional Arabic.
+- Correct RTL layout.
+- Proper Arabic typography.
+
+ENGLISH:
+- Entire page translates into professional English.
+- Correct LTR layout.
+- Natural English content.
+
+PRODUCT:
+- Correct model.
+- Correct CPU.
+- Correct GPU.
+- Correct AI specifications.
+- XeSS is explained correctly.
+- All technical specifications included.
+- Optional features are accurately qualified.
+
+VISUALS:
+- Authentic MEI logo.
+- Genuine uploaded Dell photographs.
+- No unrelated laptop images.
+- Consistent brand colors.
+- Premium visual quality.
+
+FUNCTIONALITY:
+- All purchase buttons work.
+- Exact purchase URL is used everywhere.
+- Language selector works.
+- FAQ accordion works.
+- Responsive mobile behavior works.
+- Mobile sticky purchase bar works.
+- Navigation links work.
+
+PERFORMANCE:
+- No broken images.
+- No console errors.
+- No horizontal overflow.
+- No layout shifts.
+- Fast loading.
+- Accessible text and controls.
+
+FINAL INSTRUCTION:
+
+Build the COMPLETE bilingual website.
+
+Do not omit sections.
+Do not simplify the requested product details.
+Do not stop after generating a preview.
+
+Deliver a polished, fully functional, premium commercial product website for MEI Branch that presents the full technical and practical value of the Dell 16 Plus DB16250 in both Arabic and English.
+
+The finished result must be suitable for real customer traffic and actual product sales.
